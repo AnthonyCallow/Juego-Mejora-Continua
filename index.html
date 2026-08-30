@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -141,17 +142,17 @@
           <div class="control">
             <div class="control-head">
               <span>Ángulo</span>
-              <strong><span id="angleValue">45</span>°</strong>
+              <strong><span id="angleValue">0</span>°</strong>
             </div>
-            <input id="angle" type="range" min="20" max="70" value="45" step="1">
+            <input id="angle" type="range" min="0" max="70" value="0" step="1">
           </div>
 
           <div class="control">
             <div class="control-head">
               <span>Potencia</span>
-              <strong><span id="powerValue">60</span>%</strong>
+              <strong><span id="powerValue">0</span>%</strong>
             </div>
-            <input id="power" type="range" min="20" max="70" value="60" step="1">
+            <input id="power" type="range" min="0" max="70" value="0" step="1">
           </div>
 
           <button id="launch" class="primary" type="button">🚀 Lanzar</button>
@@ -448,8 +449,8 @@
         busy = false;
         state = { power:false, aim:false, stability:false };
 
-        angle.value = '45';
-        power.value = '60';
+        angle.value = '0';
+        power.value = '0';
         power.max = '70';
 
         updateLabels();
